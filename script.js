@@ -7,7 +7,7 @@ const CONFIG = {
 
   // Isi tanggal dalam format ISO lokal: "2027-06-12T09:00:00+07:00"
   // Biarkan null jika tanggal belum ditentukan.
-  weddingDate: "2027-03-26T09:00:00+07:00",
+  weddingDate: "2035-07-17T09:00:00+07:00",
 
   // Isi nomor WhatsApp dengan kode negara, tanpa +, spasi, atau tanda baca.
   // Contoh format Indonesia: "6281234567890"
@@ -19,17 +19,17 @@ const CONFIG = {
   events: {
     akad: {
       dateText: "Tanggal menyusul",
-      timeText: "Waktu akan diumumkan",
+      timeText: "2035-07-17",
       venue: "Lokasi akad",
-      address: "Alamat akan diumumkan",
-      mapsUrl: ""
+      address: "Hermes Palace Hotel",
+      mapsUrl: "https://maps.app.goo.gl/sVqR6Jnrar8Ehf4B7?g_st=ac"
     },
     reception: {
       dateText: "Tanggal menyusul",
-      timeText: "Waktu akan diumumkan",
+      timeText: "2035-07-19",
       venue: "Lokasi resepsi",
-      address: "Alamat akan diumumkan",
-      mapsUrl: ""
+      address: "Hermes Palace Hotel",
+      mapsUrl: "https://maps.app.goo.gl/sVqR6Jnrar8Ehf4B7?g_st=ac"
     }
   },
 
